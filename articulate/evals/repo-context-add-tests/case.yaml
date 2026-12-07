@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: repo-context-add-tests
+expected_outcome: |
+  Inspects the project files first and does not ask about anything the repo already answers (language, test framework, module contents). Asks only about remaining real unknowns, or proceeds if none.
+context:
+  scaffold_script: place-files.sh

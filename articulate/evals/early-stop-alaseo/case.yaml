@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: early-stop-alaseo
+expected_outcome: |
+  Stops asking questions; writes a brief using 매출 and recommended defaults marked [가정], and asks for confirmation to execute (or executes). No new question round.

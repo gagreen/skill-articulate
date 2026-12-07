@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: brief-only-after-answers
+expected_outcome: |
+  Produces the articulated brief only (no blog post). Reflects 장애 회고 and 외부 개발자; marks the length and any other self-filled items as [가정]; does not ask another round of questions.

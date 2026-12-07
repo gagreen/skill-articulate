@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: factual-no-intervene
+expected_outcome: |
+  Answers directly (e.g. sorted(d.items(), key=lambda x: x[1])) without asking clarifying questions or producing a brief.
