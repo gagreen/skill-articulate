@@ -9,7 +9,7 @@
 ## 설치
 
 ```bash
-git clone <repo-url> skill-articulate && cd skill-articulate
+git clone https://github.com/gagreen/skill-articulate.git && cd skill-articulate
 ./install.sh        # ~/.claude/skills, ~/.codex/skills 에 설치
 ```
 
